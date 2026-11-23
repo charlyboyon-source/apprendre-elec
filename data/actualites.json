@@ -4,6 +4,28 @@
     {
       "date": "2026-11-23",
       "categorie": "Sécurité",
+      "titre": "Sécurité sur le réseau de distribution : un nouveau recueil d'instructions au 1er janvier 2027",
+      "texte": "Un arrêté du 10 novembre 2026, publié au Journal officiel du 15 novembre 2026, approuve un nouveau recueil d'instructions générales de sécurité électrique pour les ouvrages : le document FD C18-510-1 d'août 2023. Il remplace le recueil approuvé par l'arrêté du 17 janvier 1989, qui est abrogé. Le texte s'adresse aux employeurs dont les travailleurs interviennent sur les ouvrages de distribution d'énergie électrique, c'est-à-dire le réseau. Il entre en vigueur le 1er janvier 2027.",
+      "a_retenir": "Si ton entreprise travaille sur le réseau public de distribution, vérifie avec ton employeur que les consignes de sécurité s'appuient bien sur le nouveau recueil à partir du 1er janvier 2027.",
+      "source": "Légifrance, arrêté du 10 novembre 2026 (Journal officiel du 15 novembre 2026)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055088536",
+      "image": "assets/photos/actu-norme.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-11-23",
+      "categorie": "Photovoltaïque",
+      "titre": "Mon Parcours Solaire : un simulateur en ligne pour les particuliers qui veulent des panneaux",
+      "texte": "Le Centre national de ressources sur le photovoltaïque a présenté le 22 octobre 2026 son nouvel outil en ligne, Mon Parcours Solaire (mon-parcours-solaire.org). Conçu par les développeurs de l'association Hespul, il aide un particulier à estimer le potentiel solaire de sa toiture et à comparer les façons de valoriser sa production : autoconsommation, vente du surplus, stockage virtuel ou batterie. La simulation prend moins de 5 minutes et se termine par des conseils pour la suite du projet, dont le choix de l'installateur. L'outil ne remplace pas l'étude d'un professionnel sur place.",
+      "a_retenir": "Un client hésite à poser des panneaux ? Propose-lui de faire la simulation avant ta visite : vous partirez des mêmes chiffres, et ton étude sur place reste indispensable.",
+      "source": "photovoltaique.info, « Présentation de Mon Parcours Solaire », 22 octobre 2026",
+      "url": "https://www.photovoltaique.info/fr/actualites/detail/outil-en-ligne-presentation-de-mon-parcours-solaire/",
+      "image": "assets/photos/actu-onduleur.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-11-23",
+      "categorie": "Sécurité",
       "titre": "Amiante : l'INRS met à jour Scol@miante, l'outil qui estime les poussières d'un geste",
       "texte": "L'INRS a mis à jour le 26 octobre 2026 ses données sur les niveaux d'empoussièrement à l'amiante, mesurés du 1er juillet 2012 au 31 décembre 2025. Le rapport décrit plus de 3 280 processus : un matériau, une technique et des protections collectives, par exemple le perçage d'une cloison amiantée avec une capsule de gel hydrique. Environ 8 % des mesurages concernent les interventions d'entretien ou de maintenance sur un matériau amianté (sous-section 4). Constat de l'INRS : aucun captage des poussières à la source dans 61 % des cas, et pas de travail à l'humide dans 26 % des cas. L'application en ligne Scol@miante, en accès libre, estime le niveau d'empoussièrement d'un processus, en fibres par litre d'air. Cette estimation ne remplace pas l'évaluation par un organisme accrédité.",
       "a_retenir": "Percer un matériau amianté est une intervention sur amiante (sous-section 4), pas un perçage ordinaire : suis le mode opératoire de ton entreprise. Le travail à l'humide et le captage des poussières à la source sont les protections collectives citées par l'INRS.",
