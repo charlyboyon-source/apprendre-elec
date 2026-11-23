@@ -2,6 +2,17 @@
   "regles": "Une actualité n'est publiée que si elle est vérifiée sur une source officielle ou sur le site du fabricant, citée avec son lien. Texte écrit avec nos mots, jamais recopié. Les plus récentes en premier. Les images sont des photos générées par l'IA de Canva pour ce site (dossier assets/photos) : on ne reprend jamais les photos des fabricants ou d'autres sites.",
   "actualites": [
     {
+      "date": "2026-11-23",
+      "categorie": "Sécurité",
+      "titre": "Amiante : l'INRS met à jour Scol@miante, l'outil qui estime les poussières d'un geste",
+      "texte": "L'INRS a mis à jour le 26 octobre 2026 ses données sur les niveaux d'empoussièrement à l'amiante, mesurés du 1er juillet 2012 au 31 décembre 2025. Le rapport décrit plus de 3 280 processus : un matériau, une technique et des protections collectives, par exemple le perçage d'une cloison amiantée avec une capsule de gel hydrique. Environ 8 % des mesurages concernent les interventions d'entretien ou de maintenance sur un matériau amianté (sous-section 4). Constat de l'INRS : aucun captage des poussières à la source dans 61 % des cas, et pas de travail à l'humide dans 26 % des cas. L'application en ligne Scol@miante, en accès libre, estime le niveau d'empoussièrement d'un processus, en fibres par litre d'air. Cette estimation ne remplace pas l'évaluation par un organisme accrédité.",
+      "a_retenir": "Percer un matériau amianté est une intervention sur amiante (sous-section 4), pas un perçage ordinaire : suis le mode opératoire de ton entreprise. Le travail à l'humide et le captage des poussières à la source sont les protections collectives citées par l'INRS.",
+      "source": "INRS, actualité « Actualisation des données sur les niveaux d'empoussièrement à l'amiante », mise à jour le 26 octobre 2026",
+      "url": "https://www.inrs.fr/actualites/empoussierement-amiante-scolamiante-maj2026.html",
+      "image": "assets/photos/actu-norme.webp",
+      "image_generee": true
+    },
+    {
       "date": "2026-11-18",
       "categorie": "Réglementation",
       "titre": "Heures creuses : des plages différentes l'hiver et l'été à partir du 1er décembre",
