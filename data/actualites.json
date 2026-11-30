@@ -2,6 +2,17 @@
   "regles": "Une actualité n'est publiée que si elle est vérifiée sur une source officielle ou sur le site du fabricant, citée avec son lien. Texte écrit avec nos mots, jamais recopié. Les plus récentes en premier. Les images sont des photos générées par l'IA de Canva pour ce site (dossier assets/photos) : on ne reprend jamais les photos des fabricants ou d'autres sites.",
   "actualites": [
     {
+      "date": "2026-11-30",
+      "categorie": "Normes",
+      "titre": "Flex Ready : un standard pour faire dialoguer les bâtiments tertiaires avec le réseau électrique",
+      "texte": "RTE, Enedis, le GIMELEC et Think Smartgrids ont lancé le 26 novembre 2026 Flex Ready, un standard de communication entre les bâtiments tertiaires et les acteurs du système électrique. Il concerne les systèmes de pilotage énergétique (les BACS, ou d'autres dispositifs) qui équipent des bâtiments tertiaires de puissance supérieure à 36 kVA. Aligné sur le standard international IEC 62746-4, il leur donne un langage commun pour recevoir les demandes de flexibilité des agrégateurs et les tarifs des fournisseurs d'électricité. Le bâtiment peut alors décaler ou réduire sa consommation quand le système électrique en a besoin. Les fabricants de systèmes de pilotage peuvent dès maintenant utiliser la marque collective Flex Ready. Un webinaire national de lancement est annoncé le 14 décembre 2026.",
+      "a_retenir": "En tertiaire, quand tu poses ou remplaces un système de pilotage du bâtiment, regarde si le matériel porte la marque Flex Ready : il est prévu pour dialoguer avec le fournisseur d'électricité et les opérateurs de flexibilité.",
+      "source": "Enedis, communiqué de presse « Lancement de Flex Ready®, le premier standard de communication entre les bâtiments et les acteurs du système électrique », 26 novembre 2026",
+      "url": "https://www.enedis.fr/presse/lancement-de-flex-readyr-le-premier-standard-de-communication-entre-les-batiments-et-les",
+      "image": "assets/photos/actu-norme.webp",
+      "image_generee": true
+    },
+    {
       "date": "2026-11-23",
       "categorie": "Sécurité",
       "titre": "Sécurité sur le réseau de distribution : un nouveau recueil d'instructions au 1er janvier 2027",
