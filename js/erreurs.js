@@ -35,7 +35,7 @@ function afficherListe() {
       <section class="outil-carte">
         <h2>Aucune erreur enregistrée</h2>
         <p>Dès que tu rates une question dans un quiz ou dans l'examen blanc, elle arrive ici. Tu pourras la rejouer jusqu'à la réussir.</p>
-        <div class="page-actions"><a class="bouton-plein" href="examen.html">Faire un examen blanc</a><a class="bouton-creux" href="index.html">Retour au parcours</a></div>
+        <div class="page-actions"><a class="bouton-plein" href="examen.html">Faire un examen blanc</a><a class="bouton-creux" href="./">Retour au parcours</a></div>
       </section>`;
     return;
   }

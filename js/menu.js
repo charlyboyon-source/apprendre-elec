@@ -25,7 +25,7 @@ export function brancherMenu(onChangement) {
       <button class="menu-fermer" type="button" aria-label="Fermer">✕</button>
     </div>
     <nav class="menu-liens">
-      <a class="menu-lien${actif(surParcours)}" href="index.html">⚡ Accueil et parcours</a>
+      <a class="menu-lien${actif(surParcours)}" href="./">⚡ Accueil et parcours</a>
       <p class="menu-titre">Cours</p>
       <a class="menu-lien${actif(page === "cours.html")}" href="cours.html">📖 Tous les cours</a>
       <a class="menu-lien${actif(page === "fiche.html")}" href="fiche.html">🖨 Fiches mémo</a>
