@@ -3,6 +3,28 @@
   "actualites": [
     {
       "date": "2026-11-30",
+      "categorie": "Sécurité",
+      "titre": "Vibrations des machines tenues à la main : l'INRS rappelle les seuils et propose un outil d'évaluation",
+      "texte": "Dans une actualité du 25 novembre 2026, l'INRS rappelle que les machines portatives ou guidées à la main transmettent des vibrations aux mains et aux bras, avec à la clé des atteintes des articulations, des nerfs et des vaisseaux, surtout aux mains, aux poignets et aux coudes. L'exposition se mesure sur une journée de référence de 8 heures, avec un indicateur noté A(8). Pour les membres supérieurs, le Code du travail fixe une valeur qui déclenche l'action de prévention, 2,5 m/s², et une valeur limite à ne pas dépasser, 5 m/s². L'INRS met à disposition un outil simplifié, Osev, pour estimer cette exposition.",
+      "a_retenir": "Quand tu passes des heures avec une machine qui vibre dans les mains, le froid et les postures difficiles aggravent les effets : à l'achat, choisis la machine qui vibre le moins et parles-en à ton employeur.",
+      "source": "INRS, actualité du 25 novembre 2026",
+      "url": "https://www.inrs.fr/actualites/vibrations-mecaniques-travail-inrs.html",
+      "image": "assets/photos/actu-perforateur.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-11-30",
+      "categorie": "Sécurité",
+      "titre": "Chutes de plain-pied : la deuxième cause d'accident du travail, rappelle l'INRS",
+      "texte": "Dans une actualité du 30 novembre 2026, l'INRS rappelle que les chutes de plain-pied (glissade, faux pas, obstacle au sol) sont la deuxième cause d'accident du travail, avec plus de 100 000 chutes recensées chaque année. Parmi les causes citées : les sols encombrés ou abîmés, les câbles au sol, un éclairage insuffisant et les déplacements faits dans la précipitation. Pour l'INRS, la prévention ne peut pas reposer sur la seule vigilance des salariés : il faut dégager les circulations, entretenir les sols et bien éclairer. Un webinaire en direct est annoncé le mardi 15 décembre à 11 h.",
+      "a_retenir": "Sur le chantier, range tes couronnes, tes chutes de gaine et tes rallonges hors des passages, et éclaire la zone de travail : un câble qui traîne au sol suffit à faire tomber un collègue.",
+      "source": "INRS, actualité du 30 novembre 2026",
+      "url": "https://www.inrs.fr/actualites/chutes-plain-pied-risque-quotidien.html",
+      "image": "assets/photos/actu-norme.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-11-30",
       "categorie": "Normes",
       "titre": "Flex Ready : un standard pour faire dialoguer les bâtiments tertiaires avec le réseau électrique",
       "texte": "RTE, Enedis, le GIMELEC et Think Smartgrids ont lancé le 26 novembre 2026 Flex Ready, un standard de communication entre les bâtiments tertiaires et les acteurs du système électrique. Il concerne les systèmes de pilotage énergétique (les BACS, ou d'autres dispositifs) qui équipent des bâtiments tertiaires de puissance supérieure à 36 kVA. Aligné sur le standard international IEC 62746-4, il leur donne un langage commun pour recevoir les demandes de flexibilité des agrégateurs et les tarifs des fournisseurs d'électricité. Le bâtiment peut alors décaler ou réduire sa consommation quand le système électrique en a besoin. Les fabricants de systèmes de pilotage peuvent dès maintenant utiliser la marque collective Flex Ready. Un webinaire national de lancement est annoncé le 14 décembre 2026.",
