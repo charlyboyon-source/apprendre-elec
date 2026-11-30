@@ -1,4 +1,6 @@
 // Fiches mémo : l'essentiel d'un module en cartes illustrées, à réviser à l'écran ou à imprimer.
+// La version à cocher d'une fiche s'ouvre par fiche.html#fiche-N. Les anciennes adresses
+// fiche.html?id=N sont renvoyées vers fiches/NN-titre.html par le script en tête de fiche.html.
 import "./page.js";
 import { chargerModules, melanger } from "./donnees.js";
 
@@ -19,6 +21,8 @@ function ecrireSues(d) {
 
 let blocs = [];
 let PAGES = {};
+let MODULES = [];
+const idDemande = () => Number((location.hash.match(/^#fiche-(\d+)$/) || [])[1]);
 
 async function init() {
   const [modules, parcours, pages] = await Promise.all([
@@ -28,9 +32,15 @@ async function init() {
   ]);
   PAGES = pages;
   blocs = parcours.blocs;
-  const id = Number(new URLSearchParams(location.search).get("id"));
-  const module = modules.find((m) => m.id === id);
-  if (module) afficherFiche(module, modules); else afficherListe(modules);
+  MODULES = modules;
+  afficher();
+  window.addEventListener("hashchange", afficher);
+}
+
+function afficher() {
+  const id = idDemande();
+  const module = MODULES.find((m) => m.id === id);
+  if (module) afficherFiche(module, MODULES); else afficherListe(MODULES);
 }
 
 function afficherListe(modules) {
@@ -48,7 +58,7 @@ function afficherListe(modules) {
         const total = m.cours.sections.length;
         const fait = (sues[m.id] || []).filter((x) => x < total).length;
         return `
-        <a class="fiche-vignette bloc-${b.id}" href="fiche.html?id=${m.id}">
+        <a class="fiche-vignette bloc-${b.id}" href="fiche.html#fiche-${m.id}">
           <span class="fiche-vignette-image"><img src="assets/svg/${m.cours.sections[0].svg}" alt="" loading="lazy"></span>
           <span class="fiche-vignette-num">Module ${m.id}</span>
           <span class="fiche-vignette-titre">${m.titre}</span>
@@ -101,8 +111,8 @@ function afficherFiche(m, modules) {
     </section>
     <p class="fiche-signature">apprendre-electricite.fr — fiche du module ${m.id}</p>
     <nav class="page-voisins non-imprime">
-      ${i > 0 ? `<a href="fiche.html?id=${modules[i - 1].id}">← ${modules[i - 1].titre}</a>` : "<span></span>"}
-      ${i < modules.length - 1 ? `<a href="fiche.html?id=${modules[i + 1].id}">${modules[i + 1].titre} →</a>` : "<span></span>"}
+      ${i > 0 ? `<a href="fiche.html#fiche-${modules[i - 1].id}">← ${modules[i - 1].titre}</a>` : "<span></span>"}
+      ${i < modules.length - 1 ? `<a href="fiche.html#fiche-${modules[i + 1].id}">${modules[i + 1].titre} →</a>` : "<span></span>"}
     </nav>`;
 
   zone.querySelector(".fiche-imprimer").addEventListener("click", () => window.print());

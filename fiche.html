@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
+  <script>
+    // Anciennes adresses fiche.html?id=N : on renvoie vers la page de la fiche.
+    (function () {
+      var FICHES = {"1": "fiches/01-la-nature-de-l-electricite.html", "2": "fiches/02-la-loi-d-ohm-et-la-puissance.html", "3": "fiches/03-le-circuit-electrique.html", "4": "fiches/04-serie-parallele-et-courant-alternatif.html", "5": "fiches/05-le-danger-electrique-pour-le-corps-humain.html", "6": "fiches/06-la-protection-des-personnes.html", "7": "fiches/07-l-electricite-dans-la-salle-de-bain.html", "8": "fiches/08-le-materiel-et-son-environnement.html", "9": "fiches/09-travailler-en-securite.html", "10": "fiches/10-fusibles-et-disjoncteurs.html", "11": "fiches/11-le-tableau-electrique-et-ses-differentiels.html", "12": "fiches/12-conducteurs-et-cables.html", "13": "fiches/13-conduits-et-modes-de-pose.html", "14": "fiches/14-la-gtl-et-les-circuits-du-logement.html", "15": "fiches/15-lire-un-schema-electrique.html", "16": "fiches/16-simple-et-double-allumage.html", "17": "fiches/17-va-et-vient-et-permutateur.html", "18": "fiches/18-telerupteur-et-minuterie.html", "19": "fiches/19-eau-chaude-et-heures-creuses.html", "20": "fiches/20-recharge-de-vehicule-et-domotique.html", "21": "fiches/21-le-photovoltaique.html"};
+      var id = String(Number(new URLSearchParams(location.search).get("id")));
+      if (Object.prototype.hasOwnProperty.call(FICHES, id)) location.replace(FICHES[id]);
+    })();
+  </script>
   <title>Fiches mémo d&#x27;électricité à imprimer : les 21 cours</title>
   <meta name="description" content="L&#x27;essentiel de chaque cours en une page : les fiches mémo d&#x27;ApprendreElec, à relire avant un contrôle ou à imprimer.">
   <link rel="canonical" href="https://apprendre-electricite.fr/fiche.html">
@@ -30,6 +38,7 @@
     <div class="fiche-zone">
     <h1>Fiches mémo</h1>
     <p class="niveau-objectif">L'essentiel de chaque cours en quelques cartes illustrées : à relire avant un contrôle, à imprimer, ou à réviser en cochant ce que tu sais déjà.</p>
+    <noscript><p class="niveau-message">Tu cherches une fiche par son ancienne adresse (fiche.html?id=…) ? Elle a changé d'adresse : choisis-la dans la liste ci-dessous.</p></noscript>
     <section class="outil-carte">
       <h2>Bloc 1 — Les bases de l'électricité</h2>
       <ul class="liste-modules">
