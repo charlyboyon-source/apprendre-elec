@@ -332,3 +332,17 @@
 .zoom-voile.large .zoom-cadre img { width: min(1680px, 96vw); }
 @media (max-width: 700px) { .zoom-voile.large .zoom-cadre img { width: 1500px; } }
 .zoom-fermer { position: absolute; top: 8px; right: 10px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: #1c2530; font-size: 1.3rem; font-weight: 800; cursor: pointer; }
+
+/* Pages schéma : source sous une valeur, sources de la page, couleurs des fils */
+.source { font-size: 0.82rem; color: var(--texte-2); margin: -6px 0 12px; padding-left: 10px; border-left: 3px solid var(--bordure); line-height: 1.5; overflow-wrap: anywhere; }
+.source a, .sources .maj a, .couleurs-fils a { color: var(--texte-2); }
+.sources { border-left-color: var(--bordure); }
+.sources, #signaler { scroll-margin-top: 110px; } /* dégage l'en-tête collant quand on arrive par un lien */
+.sources ul { padding: 0; }
+.sources li { font-size: 0.9rem; line-height: 1.5; margin: 0 0 8px; overflow-wrap: anywhere; }
+.sources .maj { margin: 10px 0 0; }
+.couleurs-fils { margin: 0 0 14px; padding: 10px 12px; background: var(--jaune-doux); border-radius: 8px; font-size: 0.92rem; line-height: 1.55; }
+.couleurs-fils p { margin: 0 0 6px; }
+.couleurs-fils p:last-child { margin: 0; }
+.fil { white-space: nowrap; }
+.fil::before { content: ""; display: inline-block; width: 1.1em; height: 0.5em; margin-right: 4px; border-radius: 3px; border: 1px solid var(--texte); background: var(--c); vertical-align: middle; }

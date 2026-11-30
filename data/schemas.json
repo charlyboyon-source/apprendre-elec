@@ -8,7 +8,7 @@
   "multi": {"svg": "s-va-et-vient-multifilaire.svg", "fichier": "schema-va-et-vient-multifilaire", "legende": "Schéma multifilaire : chaque conducteur à sa couleur, borne par borne."},
   "materiel": "Deux interrupteurs va-et-vient (trois bornes chacun : un commun repéré L, deux navettes repérées 1 et 2), un point lumineux avec son DCL, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit d'éclairage et vérifie l'absence de tension (VAT) sur les conducteurs que tu vas toucher.",
+   "Ouvre le disjoncteur du circuit d'éclairage, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT) sur les conducteurs que tu vas toucher.",
    "Repère la borne commune de chaque va-et-vient : L, une flèche ou une borne d'une autre couleur. Sans repère lisible, un contrôle de continuité te la donne : c'est la borne reliée à l'une puis à l'autre quand tu bascules.",
    "Au premier va-et-vient, raccorde la phase (rouge) sur la borne commune L.",
    "Tire les deux navettes entre les bornes 1 et 2 des deux va-et-vient. Elles ne vont nulle part ailleurs : ni au tableau, ni à la lampe.",
@@ -27,8 +27,8 @@
   "erreurs": [
    ["Confondre un commun et une navette", "C'est l'erreur qui ne pardonne pas : la phase ou le retour lampe se retrouve sur une borne de navette. Le montage ne marche plus que dans certaines positions."],
    ["Croire que les navettes ont un sens", "Les deux navettes sont interchangeables. Si tu les croises entre les deux appareils, le montage fonctionne quand même : seules les positions « allumé » des bascules changent."],
-   ["Faire passer le neutre par les interrupteurs", "Le neutre et le conducteur de protection vont directement à la lampe. La commande coupe la phase, jamais le neutre."],
-   ["Se fier à la position de la bascule", "Avec un va-et-vient, « en haut » ne veut pas dire « allumé ». Avant d'intervenir : disjoncteur ouvert, absence de tension vérifiée."]
+   ["Faire passer le neutre par les interrupteurs", "Le neutre et le conducteur de protection vont directement à la lampe. La commande se place sur la phase, pas sur le neutre."],
+   ["Se fier à la position de la bascule", "Avec un va-et-vient, « en haut » ne veut pas dire « allumé ». Avant d'intervenir : disjoncteur ouvert et condamné, absence de tension vérifiée."]
   ],
   "pannes": [
    ["La lampe ne répond que dans certaines positions", "Un commun et une navette sont inversés sur l'un des deux appareils. Hors tension, identifie la borne commune de chacun et recâble."],
@@ -51,10 +51,10 @@
   "reponse": "Le télérupteur commande un éclairage depuis <b>trois endroits ou plus</b>, avec de simples boutons-poussoirs. Il faut <b>un télérupteur</b>, le plus souvent au tableau, et autant de <b>boutons-poussoirs en parallèle</b> que de points de commande ; en montage 3 fils, chaque bouton-poussoir ne reçoit que deux fils.",
   "dev": {"svg": "c18-dev.svg", "fichier": "schema-telerupteur-developpe", "legende": "Schéma développé : à gauche le circuit de commande (boutons-poussoirs et bobine A1-A2), à droite le circuit de puissance (contact 1-2 et lampe)."},
   "multi": {"svg": "s-telerupteur-multifilaire.svg", "fichier": "schema-telerupteur-multifilaire", "legende": "Schéma multifilaire du montage 3 fils : la même phase sert à la commande et à la puissance."},
-  "materiel": "Un télérupteur (bobine entre A1 et A2, contact entre 1 et 2), des boutons-poussoirs, un ou plusieurs points lumineux, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
+  "materiel": "Un télérupteur (sur le folio de cette page : bobine repérée A1-A2, contact repéré 1-2), des boutons-poussoirs, un ou plusieurs points lumineux, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit et vérifie l'absence de tension (VAT), y compris sur le circuit de commande.",
-   "Lis les repères gravés sur le télérupteur : A1 et A2 pour la bobine, 1 et 2 pour le contact. Lis aussi la tension de la bobine.",
+   "Ouvre le disjoncteur du circuit, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT), y compris sur le circuit de commande.",
+   "Lis les repères gravés sur le télérupteur et sa notice. Sur le folio de cette page : A1 et A2 pour la bobine, 1 et 2 pour le contact. Lis aussi la tension de la bobine.",
    "Raccorde la phase (rouge) sur la borne 1, et fais-la repartir vers tous les boutons-poussoirs.",
    "Relie les boutons-poussoirs en parallèle : la phase d'un côté, le retour bouton-poussoir (blanc) de l'autre. Ramène ce retour sur la borne A1.",
    "Relie la borne A2 au neutre (bleu).",
@@ -96,9 +96,9 @@
   "reponse": "Le simple allumage commande un point lumineux depuis <b>un seul endroit</b>. Il faut <b>un interrupteur simple</b> à deux bornes : deux fils à l'interrupteur (la phase et le retour lampe), trois fils à la lampe (le retour lampe, le neutre et le conducteur de protection).",
   "dev": {"svg": "c16-simple-dev.svg", "fichier": "schema-simple-allumage-developpe", "legende": "Schéma développé : interrupteur ouvert, la boucle est coupée ; fermé, le courant traverse la lampe et revient par le neutre."},
   "multi": {"svg": "s-simple-allumage-multifilaire.svg", "fichier": "schema-simple-allumage-multifilaire", "legende": "Schéma multifilaire : la phase passe par l'interrupteur, le neutre et la terre vont directement à la lampe."},
-  "materiel": "Un interrupteur simple, un point lumineux équipé d'un DCL, trois conducteurs de 1,5 mm² (phase, neutre, conducteur de protection) sous un disjoncteur de 16 A au maximum. Le circuit d'éclairage compte 8 points lumineux au plus.",
+  "materiel": "Un interrupteur simple, un point lumineux équipé d'un DCL, trois conducteurs de 1,5 mm² (phase, neutre, conducteur de protection) sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit d'éclairage et vérifie l'absence de tension (VAT).",
+   "Ouvre le disjoncteur du circuit d'éclairage, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT).",
    "Raccorde la phase (rouge) sur la borne d'arrivée de l'interrupteur, souvent repérée L.",
    "De l'autre borne de l'interrupteur, fais partir le retour lampe (orange) jusqu'à la borne L du point lumineux.",
    "Raccorde le neutre (bleu) directement à la lampe, sans passer par l'interrupteur.",
@@ -112,10 +112,10 @@
    ["Lampe (DCL)", "PE (terre)", "Conducteur de protection, directement du tableau", "vert-jaune"]
   ],
   "erreurs": [
-   ["Couper le neutre au lieu de la phase", "La lampe s'éteint, mais la phase arrive toujours à la douille : celui qui change l'ampoule en touchant le culot fait un contact direct. L'interrupteur coupe toujours la phase."],
-   ["Oublier la terre parce que le luminaire est de classe II", "Le conducteur de protection arrive toujours jusqu'au DCL. Le prochain luminaire sera peut-être en métal."],
-   ["Prendre l'interrupteur pour un appareil de sécurité", "C'est un appareil de commande. Avant d'intervenir sur un point lumineux : disjoncteur ouvert et absence de tension vérifiée."],
-   ["Poser l'interrupteur derrière la porte", "Il se place à l'entrée de la pièce, côté poignée, entre 0,90 m et 1,30 m du sol fini."]
+   ["Couper le neutre au lieu de la phase", "La lampe s'éteint, mais la phase arrive toujours à la douille : celui qui change l'ampoule en touchant le culot fait un contact direct. On place donc l'interrupteur sur la phase."],
+   ["Oublier la terre parce que le luminaire est de classe II", "On amène le conducteur de protection jusqu'au DCL, même si le luminaire posé aujourd'hui est de classe II : le prochain aura peut-être besoin de la terre."],
+   ["Prendre l'interrupteur pour un appareil de sécurité", "C'est un appareil de commande. Avant d'intervenir sur un point lumineux : disjoncteur ouvert et condamné, absence de tension vérifiée."],
+   ["Poser l'interrupteur derrière la porte", "Il se place à l'entrée de la pièce. Dans les logements neufs soumis aux règles d'accessibilité, les commandes sont entre 0,90 m et 1,30 m du sol."]
   ],
   "pannes": [
    ["La lampe ne s'allume pas", "Du plus simple au plus compliqué : l'ampoule, puis le disjoncteur, puis une connexion desserrée ou un conducteur coupé (phase à l'interrupteur, retour lampe, neutre à la lampe)."],
@@ -124,7 +124,7 @@
   ],
   "faq": [
    ["Combien de fils pour un simple allumage ?", "Deux fils à l'interrupteur : la phase et le retour lampe. Trois fils à la lampe : le retour lampe, le neutre et le conducteur de protection."],
-   ["Quelle section de fil pour un circuit d'éclairage ?", "1,5 mm², sous un disjoncteur de 16 A au maximum, avec 8 points lumineux au plus par circuit."],
+   ["Quelle section de fil pour un circuit d'éclairage ?", "1,5 mm², sous un disjoncteur de 16 A au maximum. Promotelec indique 8 points lumineux au plus sur un circuit ainsi protégé."],
    ["Qu'est-ce que le retour lampe ?", "C'est le conducteur qui relie l'interrupteur à la lampe : une phase « commandée », sous tension seulement quand l'interrupteur est fermé. Sur ce site, on le dessine en orange."],
    ["Peut-on allumer plusieurs lampes avec un seul interrupteur ?", "Oui : on les branche en parallèle. Chacune reçoit le même retour lampe et le même neutre."],
    ["Faut-il respecter le sens des bornes de l'interrupteur ?", "Sur un simple allumage, inverser les deux bornes ne change rien au fonctionnement. Prends quand même l'habitude de respecter le repère L : sur les montages suivants, l'erreur ne pardonne plus."]
@@ -140,7 +140,7 @@
   "multi": {"svg": "s-double-allumage-multifilaire.svg", "fichier": "schema-double-allumage-multifilaire", "legende": "Schéma multifilaire : une phase sur la borne commune, un retour lampe par sortie."},
   "materiel": "Un interrupteur double (une borne commune et deux bornes de sortie, dans une seule boîte d'encastrement), deux points lumineux avec leur DCL, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit d'éclairage et vérifie l'absence de tension (VAT).",
+   "Ouvre le disjoncteur du circuit d'éclairage, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT).",
    "Repère la borne commune de l'interrupteur double et raccorde-y la phase (rouge).",
    "De la première borne de sortie, fais partir un retour lampe (orange) vers le premier point lumineux.",
    "De la seconde borne de sortie, fais partir l'autre retour lampe vers le second point lumineux. Repère-les dès le tirage, par un marquage.",
@@ -182,7 +182,7 @@
   "multi": {"svg": "s-permutateur-multifilaire.svg", "fichier": "schema-permutateur-multifilaire", "legende": "Schéma multifilaire : va-et-vient, permutateur, va-et-vient."},
   "materiel": "Deux interrupteurs va-et-vient (aux deux extrémités), un permutateur (au milieu), un point lumineux avec son DCL, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit d'éclairage et vérifie l'absence de tension (VAT).",
+   "Ouvre le disjoncteur du circuit d'éclairage, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT).",
    "Au premier va-et-vient, raccorde la phase (rouge) sur la borne commune L.",
    "Tire deux navettes des bornes 1 et 2 du premier va-et-vient jusqu'aux deux bornes d'arrivée du permutateur.",
    "Tire deux autres navettes des deux bornes de départ du permutateur jusqu'aux bornes 1 et 2 du second va-et-vient.",
@@ -225,7 +225,7 @@
   "multi": {"svg": "s-minuterie-multifilaire.svg", "fichier": "schema-minuterie-multifilaire", "legende": "Schéma multifilaire : le repérage des bornes varie selon l'appareil, lis toujours sa notice."},
   "materiel": "Une minuterie, des boutons-poussoirs, un ou plusieurs points lumineux, des conducteurs de 1,5 mm² sous un disjoncteur de 16 A au maximum.",
   "etapes": [
-   "Coupe le disjoncteur du circuit et vérifie l'absence de tension (VAT), y compris sur le circuit de commande.",
+   "Ouvre le disjoncteur du circuit, condamne-le pour que personne ne le referme, puis vérifie l'absence de tension (VAT), y compris sur le circuit de commande.",
    "Lis la notice de la minuterie : le repérage des bornes change d'un appareil à l'autre. Repère l'alimentation (phase et neutre), l'entrée de commande et la sortie vers les lampes. Sur le folio de cette page, elles sont repérées L, N, B et S.",
    "Alimente la minuterie : la phase (rouge) et le neutre (bleu).",
    "Relie les boutons-poussoirs en parallèle : la phase d'un côté, le retour bouton-poussoir (blanc) de l'autre, ramené sur l'entrée de commande de la minuterie.",
@@ -244,7 +244,7 @@
    ["Régler une durée trop courte", "Une minuterie trop courte dans un escalier, c'est quelqu'un dans le noir entre deux étages. Parcours le trajet le plus long, au pas d'une personne chargée."],
    ["Oublier la marche permanente", "La plupart des minuteries ont une position marche permanente, utile pour un ménage ou un déménagement. Si l'éclairage ne s'éteint plus, vérifie d'abord cette position."],
    ["Multiplier les boutons-poussoirs lumineux", "Leur nombre est limité : chaque voyant laisse passer un très faible courant, et trop de voyants finissent par faire réagir l'appareil."],
-   ["Câbler sans la notice", "Contrairement au télérupteur, le repérage des bornes n'est pas le même d'un appareil à l'autre."]
+   ["Câbler sans la notice", "Le repérage des bornes change d'un appareil à l'autre : lis la notice avant de serrer."]
   ],
   "pannes": [
    ["L'éclairage ne s'éteint plus", "Le sélecteur est resté sur marche permanente, ou un bouton-poussoir est resté enfoncé : la commande reçoit la phase en continu."],
@@ -263,17 +263,17 @@
   "slug": "schema-contacteur-heures-creuses", "module": 19, "court": "Contacteur heures creuses",
   "titre": "Schéma contacteur heures creuses : branchement",
   "description": "Le schéma du contacteur heures creuses du chauffe-eau : bornes A1, A2, C1 et C2, disjoncteurs 2 A et 20 A, branchement pas à pas et pannes.",
-  "reponse": "Le contacteur heures creuses met le chauffe-eau en marche <b>seulement pendant les heures creuses</b>. Il se câble en deux circuits : une <b>commande</b> protégée par un disjoncteur de 2 A, pilotée par le contact C1-C2 du compteur, et une <b>puissance</b> en 2,5 mm² sous un disjoncteur de 20 A.",
+  "reponse": "Le contacteur heures creuses met le chauffe-eau en marche <b>seulement pendant les heures creuses</b>. Il se câble en deux circuits : une <b>commande</b> protégée par un disjoncteur de 2 A, pilotée par le contact C1-C2 du compteur Linky, et une <b>puissance</b> en 2,5 mm² sous un disjoncteur de 20 A au maximum.",
   "dev": {"svg": "c19-cablage.svg", "fichier": "schema-contacteur-heures-creuses-developpe", "legende": "Schéma développé : à gauche la commande (2 A, C1-C2, bobine A1-A2), à droite la puissance (20 A, contacts, chauffe-eau)."},
   "multi": {"svg": "s-contacteur-heures-creuses-multifilaire.svg", "fichier": "schema-contacteur-heures-creuses-multifilaire", "legende": "Schéma multifilaire : le conducteur de protection va directement au chauffe-eau."},
-  "materiel": "Un contacteur heures creuses (bobine A1-A2, contacts de puissance, manette Auto · 0 · I), un disjoncteur de 2 A pour la commande, un disjoncteur de 20 A et des conducteurs de 2,5 mm² pour le chauffe-eau, le tout derrière un interrupteur différentiel de sensibilité 30 mA.",
+  "materiel": "Un contacteur heures creuses (bobine A1-A2, contacts de puissance, manette Auto · 0 · I), un disjoncteur de 2 A pour la commande, un disjoncteur de 20 A au maximum et des conducteurs de 2,5 mm² pour le chauffe-eau, le tout derrière un interrupteur différentiel de sensibilité 30 mA.",
   "etapes": [
-   "Coupe les disjoncteurs concernés et vérifie l'absence de tension (VAT).",
+   "Ouvre les disjoncteurs concernés, condamne-les pour que personne ne les referme, puis vérifie l'absence de tension (VAT).",
    "Commande : amène la phase protégée par le disjoncteur de 2 A sur la borne C1 du compteur.",
    "De la borne C2 du compteur, rejoins la borne A1 de la bobine du contacteur.",
    "Relie la borne A2 de la bobine au neutre du disjoncteur de 2 A (bleu) : le circuit de commande a sa phase et son neutre sous le même disjoncteur.",
    "Puissance : fais passer la phase et le neutre du disjoncteur de 20 A par les contacts de puissance du contacteur, puis vers le chauffe-eau, en 2,5 mm².",
-   "Raccorde le conducteur de protection (vert-jaune) directement au chauffe-eau. Le chauffe-eau se raccorde à poste fixe, sans prise de courant.",
+   "Raccorde le conducteur de protection (vert-jaune) directement au chauffe-eau. Sur ce schéma, le chauffe-eau est raccordé par une sortie de câble, sans prise de courant.",
    "Remets sous tension, passe en marche forcée (I) pour vérifier la puissance, puis reviens sur Auto."
   ],
   "bornes": [
@@ -288,8 +288,8 @@
   "erreurs": [
    ["Oublier le disjoncteur de 2 A", "Il y a deux disjoncteurs : le 2 A pour la commande, le 20 A pour la puissance."],
    ["Laisser le contacteur sur I", "Un contacteur oublié en marche forcée fait chauffer en heures pleines pendant des mois sans que personne s'en aperçoive. Après une marche forcée, on revient sur Auto."],
-   ["Brancher le chauffe-eau sur une prise", "Il se raccorde à poste fixe, par une sortie de câble ou une boîte de connexion, sur un circuit spécialisé."],
-   ["Se fier au thermostat", "Ce n'est pas un organe de coupure : résistance froide ne veut pas dire appareil hors tension. Disjoncteur ouvert, absence de tension vérifiée sur le bornier."]
+   ["Brancher le chauffe-eau sur le circuit des prises", "Il lui faut son propre circuit (circuit spécialisé), protégé par un disjoncteur de 20 A au maximum."],
+   ["Se fier au thermostat", "Ce n'est pas un organe de coupure : résistance froide ne veut pas dire appareil hors tension. Disjoncteur ouvert et condamné, absence de tension vérifiée sur le bornier."]
   ],
   "pannes": [
    ["Plus d'eau chaude le matin, mais la marche forcée fonctionne", "La puissance est bonne : c'est le circuit de commande qu'il faut contrôler. Regarde le disjoncteur de 2 A, puis le signal aux bornes C1-C2."],
@@ -298,9 +298,9 @@
   ],
   "faq": [
    ["À quoi servent les positions Auto, 0 et I ?", "Auto : le contacteur suit le signal du compteur. 0 : arrêt, le chauffe-eau est coupé. I : marche forcée, le chauffe-eau chauffe tout de suite, quelle que soit l'heure."],
-   ["Quel disjoncteur pour un chauffe-eau ?", "Un disjoncteur de 20 A, avec des conducteurs de 2,5 mm², sur un circuit spécialisé. Exemple : un chauffe-eau de 2 300 W sous 230 V appelle 10 A."],
-   ["Où se trouve le contact heures creuses ?", "Sur le compteur, entre deux bornes repérées C1 et C2. Il se ferme pendant les heures creuses."],
-   ["Quelle différence avec un télérupteur ?", "Les deux ont une bobine A1-A2. Mais le contacteur n'est pas bistable : son contact reste fermé tant que la bobine est alimentée, et s'ouvre dès qu'elle ne l'est plus."]
+   ["Quel disjoncteur pour un chauffe-eau ?", "Un disjoncteur de 20 A au maximum, avec des conducteurs de 2,5 mm², sur un circuit spécialisé. Exemple : un chauffe-eau de 2 300 W sous 230 V appelle 10 A."],
+   ["Où se trouve le contact heures creuses ?", "Sur le compteur Linky : c'est un contact sec, entre deux bornes repérées C1 et C2. Sur ce schéma, il est fermé pendant les heures creuses."],
+   ["Quelle différence avec un télérupteur ?", "Les deux ont une bobine. Mais le contacteur n'est pas bistable : son contact reste fermé tant que la bobine est alimentée, et s'ouvre dès qu'elle ne l'est plus."]
   ],
   "atelier": "hc", "depannage": "atelier-3d-2.html", "lexique": ["contacteur heures creuses", "heures creuses", "ECS"], "voisins": ["schema-telerupteur", "schema-unifilaire", "schema-minuterie"]
  },
@@ -325,7 +325,7 @@
   "bornes": [
    ["Un trait vertical", "Un circuit, quel que soit son nombre de conducteurs", "Le circuit d'éclairage"],
    ["Trois traits obliques", "Trois conducteurs : phase, neutre et conducteur de protection", "Un circuit de prises"],
-   ["En tête", "Le disjoncteur de branchement (AGCP)", "Un seul, pour toute l'installation"],
+   ["En tête", "Le disjoncteur de branchement (AGCP)", "Celui du logement, tout en haut du schéma"],
    ["Deuxième rang", "Les interrupteurs différentiels, avec leur type et leur calibre", "30 mA type AC, 30 mA type A"],
    ["Troisième rang", "Les disjoncteurs, avec leur calibre", "16 A, 20 A, 32 A"],
    ["Le long du trait", "La section des conducteurs du circuit", "1,5 mm², 2,5 mm², 6 mm²"]
@@ -333,8 +333,8 @@
   "erreurs": [
    ["Le prendre pour un schéma de câblage", "L'unifilaire ne montre pas quel conducteur arrive sur quelle borne : c'est le rôle du schéma multifilaire."],
    ["Oublier de compter les traits obliques", "Un seul trait ne veut pas dire un seul fil. Ce sont les traits obliques qui donnent le nombre de conducteurs."],
-   ["Lire un calibre sans regarder la section", "Les deux vont ensemble : 1,5 mm² sous 16 A au maximum, 2,5 mm² sous 20 A, 6 mm² sous 32 A."],
-   ["Ne pas le laisser dans le tableau", "Le schéma unifilaire fait partie du dossier remis avec l'installation. Colle-en un exemplaire dans la porte du tableau."]
+   ["Lire un calibre sans regarder la section", "Les deux vont ensemble. Sur l'exemple de cette page : 1,5 mm² sous 16 A pour l'éclairage, 2,5 mm² sous 20 A pour les prises et le lave-linge, 6 mm² sous 32 A pour la plaque de cuisson en monophasé. Ce sont des calibres maximaux."],
+   ["Ne pas le laisser dans le tableau", "Un bon réflexe : en laisser un exemplaire dans la porte du tableau, pour celui qui interviendra ensuite."]
   ],
   "titre_pannes": "Quel schéma pour quelle question ?",
   "pannes": [
@@ -345,11 +345,11 @@
   ],
   "colonnes_pannes": ["La question", "Le schéma qui y répond"],
   "faq": [
-   ["Que veut dire « unifilaire » ?", "Un fil : chaque circuit est représenté par un seul trait, quel que soit le nombre de conducteurs qu'il contient. On le barre de petits traits obliques, autant que de conducteurs."],
+   ["Que veut dire « unifilaire » ?", "Un fil : chaque circuit est représenté par un seul trait, quel que soit le nombre de conducteurs qu'il contient. Par convention de dessin, on le barre de petits traits obliques, autant que de conducteurs."],
    ["Quelle différence entre unifilaire et multifilaire ?", "L'unifilaire dessine un trait par circuit et montre l'organisation du tableau. Le multifilaire dessine un trait par conducteur et montre le câblage réel, borne par borne."],
    ["Que lit-on sur le schéma unifilaire d'un tableau ?", "De haut en bas : le disjoncteur de branchement, les interrupteurs différentiels avec leur type et leur calibre, puis chaque disjoncteur avec son calibre, la section des conducteurs qu'il protège et ce qu'il alimente."],
-   ["Combien d'interrupteurs différentiels sur un tableau de logement ?", "Au moins deux, de sensibilité 30 mA. La cuisson et le lave-linge passent sous un type A, les autres circuits sous un type AC au minimum."],
-   ["Où trouve-t-on le schéma unifilaire ?", "Dans le dossier remis avec l'installation, et idéalement collé dans la porte du tableau : celui qui interviendra ensuite saura ce que protège chaque appareil."]
+   ["Combien d'interrupteurs différentiels sur un tableau de logement ?", "Au moins deux, de sensibilité 30 mA. Sur l'exemple de cette page, la plaque de cuisson et le lave-linge sont sous un interrupteur différentiel de type A, les autres circuits sous un type AC : c'est la répartition que décrit Promotelec dans sa fiche de 2019 sur la norme."],
+   ["Où trouve-t-on le schéma unifilaire ?", "Cherche-le dans la porte du tableau ou dans les documents laissés par l'installateur : celui qui intervient ensuite sait alors ce que protège chaque appareil."]
   ],
   "atelier": "", "depannage": "atelier-3d-3.html", "lexique": ["schéma unifilaire", "schéma multifilaire", "schéma développé", "schéma architectural"], "voisins": ["schema-simple-allumage", "schema-va-et-vient", "schema-contacteur-heures-creuses"]
  }
