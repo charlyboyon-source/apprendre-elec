@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Rechercher dans ApprendreElec</title>
+  <meta name="description" content="Cherche un mot dans tout le site : cours, lexique, schémas, fiches et QCM.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://apprendre-electricite.fr/recherche.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/lecon.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/habillage.css">
+</head>
+<body>
+  <header class="entete">
+    <button class="bouton-burger" aria-label="Menu">☰</button>
+    <a class="titre-site" href="./">⚡ ApprendreElec</a>
+  </header>
+  <main class="niveau page-outil page-recherche">
+    <nav class="ariane" aria-label="Fil d'Ariane"><a href="./">Accueil</a> › <span aria-current="page">Rechercher</span></nav>
+    <h1>Rechercher dans le site</h1>
+    <p class="niveau-objectif">Tape un mot ou deux : la recherche fouille les cours, le lexique, les schémas, les fiches et les QCM.</p>
+    <div class="rech-hote"></div>
+    <noscript><p>La recherche a besoin de JavaScript. Tu peux aussi passer par <a href="cours.html">la liste des cours</a> ou <a href="lexique.html">le lexique</a>.</p></noscript>
+  </main>
+  <footer class="pied">
+    <a href="./">Le parcours</a> · <a href="schemas.html">Schémas</a> · <a href="atelier-depannage.html">Dépannage 3D</a> · <a href="lexique.html">Lexique</a> · <a href="examen.html">Examen blanc</a> · <a href="calculateurs.html">Calculateurs</a> · <a href="actualites.html">Actualités</a> · <a href="a-propos.html">À propos</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="#" data-gerer-mesure>Gérer les cookies</a>
+  </footer>
+  <script type="module">
+    import "./js/page.js";
+    import { brancherPageRecherche } from "./js/recherche.js";
+    brancherPageRecherche();
+  </script>
+</body>
+</html>

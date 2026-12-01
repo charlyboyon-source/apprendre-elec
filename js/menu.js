@@ -2,6 +2,7 @@
 
 import { navigationLibre, definirNavigationLibre } from "./progression.js";
 import "./mesure.js";
+import { brancherRecherche, detaillerCours, sommaireDuCours } from "./recherche.js";
 
 // onChangement() : appelé quand un réglage change (pour rafraîchir la carte).
 export function brancherMenu(onChangement) {
@@ -26,6 +27,7 @@ export function brancherMenu(onChangement) {
     </div>
     <nav class="menu-liens">
       <a class="menu-lien${actif(surParcours)}" href="./">⚡ Accueil et parcours</a>
+      <a class="menu-lien${actif(page === "recherche.html")}" href="recherche.html">🔍 Rechercher dans le site</a>
       <p class="menu-titre">Cours</p>
       <a class="menu-lien${actif(page === "cours.html")}" href="cours.html">📖 Tous les cours</a>
       <a class="menu-lien${actif(page === "fiche.html")}" href="fiche.html">🖨 Fiches mémo</a>
@@ -109,6 +111,11 @@ export function brancherMenu(onChangement) {
     document.addEventListener("click", (ev) => { if (!ev.target.closest(".nav-haut")) fermer(); });
     document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") fermer(); });
   }
+
+  // Recherche dans tout le site (bouton dans l'en-tête), sommaires des cours.
+  brancherRecherche(entete);
+  if (page === "cours.html") detaillerCours();
+  sommaireDuCours();
 
   const bascule = drawer.querySelector(".menu-bascule");
   bascule.checked = navigationLibre();

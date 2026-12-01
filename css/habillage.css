@@ -133,3 +133,63 @@ a.depannage:hover { transform: translateY(-3px); border-color: var(--jaune); }
 .depannages-aide { max-width: 760px; margin: 30px 0 0; line-height: 1.6; }
 .depannages-aide h2 { font-size: 1.1rem; margin: 0 0 6px; }
 .depannages-aide li { margin: 4px 0; font-size: 0.95rem; }
+
+/* ---- Recherche dans le site ---- */
+.bouton-recherche { order: 3; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; background: var(--fond-3); border: 1px solid var(--bordure); border-radius: 999px; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--texte); cursor: pointer; white-space: nowrap; }
+.bouton-recherche:hover { border-color: var(--texte-2); }
+@media (max-width: 980px) { .bouton-recherche { margin-left: auto; padding: 6px 10px; } .bouton-recherche-txt { display: none; } }
+@media print { .bouton-recherche, .rech-fenetre { display: none; } }
+html.rech-ouverte { overflow: hidden; }
+.rech-fenetre { position: fixed; inset: 0; z-index: 200; }
+.rech-fenetre[hidden] { display: none; }
+.rech-fond { position: absolute; inset: 0; background: rgba(28, 37, 48, 0.55); }
+.rech-boite { position: relative; margin: 6vh auto 0; width: min(720px, calc(100% - 24px)); max-height: 86vh; display: flex; flex-direction: column; background: var(--fond-2); border-radius: 16px; box-shadow: 0 24px 60px rgba(30, 25, 10, 0.35); padding: 16px 16px 8px; }
+.rech-fermer { position: absolute; top: 8px; right: 10px; width: 36px; height: 36px; background: none; border: 0; font-size: 1.1rem; color: var(--texte-2); cursor: pointer; border-radius: 50%; }
+.rech-fermer:hover { background: var(--fond-3); }
+.rech-hote { display: flex; flex-direction: column; min-height: 0; }
+.rech-label { display: block; font-weight: 700; margin: 0 40px 8px 2px; }
+.rech-ligne { display: flex; gap: 8px; }
+.rech-champ { flex: 1; min-width: 0; padding: 12px 14px; font: inherit; font-size: 1.05rem; color: var(--texte); background: var(--fond); border: 2px solid var(--bordure); border-radius: 12px; }
+.rech-champ:focus { outline: none; border-color: var(--accent); }
+.rech-ok { flex: none; width: 48px; background: var(--jaune); color: #fff; border: 0; border-radius: 12px; font-size: 1.1rem; cursor: pointer; }
+.rech-filtres { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 2px; }
+.rech-filtre { padding: 5px 11px; font: inherit; font-size: 0.85rem; font-weight: 600; color: var(--texte); background: var(--fond-2); border: 1px solid var(--bordure); border-radius: 999px; cursor: pointer; }
+.rech-filtre.actif { background: var(--jaune); color: #fff; border-color: var(--jaune); }
+.rech-etat { margin: 10px 2px 6px; font-size: 0.85rem; color: var(--texte-2); min-height: 1.2em; }
+.rech-liste { list-style: none; margin: 0; padding: 0 0 8px; overflow-y: auto; min-height: 0; }
+.rech-resultat { display: flex; gap: 12px; align-items: flex-start; padding: 10px; border-radius: 12px; color: var(--texte); text-decoration: none; }
+.rech-resultat:hover, .rech-resultat:focus-visible, .rech-resultat.choisi { background: var(--jaune-doux); outline: none; }
+.rech-cat { flex: none; width: 92px; margin-top: 2px; padding: 3px 6px; font-size: 0.7rem; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: 0.02em; color: var(--texte); background: var(--fond-3); border-radius: 6px; }
+.rech-cat[data-cat="Cours"] { background: #ffe08a; }
+.rech-cat[data-cat="Lexique"] { background: #cfe3ff; }
+.rech-cat[data-cat="Schéma"] { background: #d3f0d9; }
+.rech-corps { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rech-corps b { font-size: 1rem; line-height: 1.3; }
+.rech-corps small { font-size: 0.8rem; color: var(--texte-2); }
+.rech-extrait { font-size: 0.85rem; line-height: 1.45; color: var(--texte-2); overflow-wrap: anywhere; }
+.rech-liste mark { background: #ffe58a; color: inherit; border-radius: 3px; padding: 0 1px; }
+.rech-exemples { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 2px 10px; }
+.rech-exemple { padding: 7px 12px; font: inherit; font-size: 0.9rem; color: var(--texte); background: var(--fond-3); border: 1px solid var(--bordure); border-radius: 999px; cursor: pointer; text-decoration: none; }
+.rech-exemple:hover { border-color: var(--texte-2); }
+@media (max-width: 600px) {
+  .rech-boite { margin-top: 0; width: 100%; max-height: 100dvh; height: 100dvh; border-radius: 0; padding: 12px 12px 4px; }
+  .rech-resultat { flex-direction: column; gap: 4px; padding: 10px 6px; }
+  .rech-cat { width: auto; }
+}
+.page-recherche .rech-hote { margin-top: 8px; }
+.page-recherche .rech-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.page-recherche .rech-liste { overflow: visible; }
+
+/* Sommaire en tête d'un cours, parties repliées sur « Tous les cours » */
+.cours-sommaire { margin: 14px 0 6px; padding: 12px 16px; background: var(--fond-2); border: 1px solid var(--bordure); border-radius: 12px; }
+.cours-sommaire b { display: block; margin-bottom: 6px; }
+.cours-sommaire ol { margin: 0; padding-left: 22px; columns: 2 260px; column-gap: 28px; }
+.cours-sommaire li { margin: 0 0 5px; line-height: 1.4; break-inside: avoid; }
+.cours-sommaire a { color: var(--texte); }
+.liste-modules li:has(.parties) { flex-wrap: wrap; }
+.parties { flex-basis: 100%; margin: 4px 0 2px 34px; font-size: 0.9rem; }
+.parties summary { cursor: pointer; color: var(--texte-2); width: fit-content; }
+.parties ol { margin: 6px 0 4px; padding-left: 20px; }
+.parties li { display: list-item; margin: 0 0 4px; padding: 0; border: 0; }
+.parties a { color: var(--texte); }
+@media print { .cours-sommaire, .parties { display: none; } }

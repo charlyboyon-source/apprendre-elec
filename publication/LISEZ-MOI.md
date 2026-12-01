@@ -100,3 +100,11 @@ Si aucune image ne convient : pas de champ `image`, l'actualité s'affiche sans 
 - une catégorie qui n'est pas dans la liste ;
 - une image indiquée mais absente du dépôt ;
 - deux actualités qui donnent la même adresse de page.
+
+## Recherche dans le site
+
+`python3 publication/recherche.py` fabrique `data/recherche.json`, l'index du moteur de recherche (bouton « Rechercher » de l'en-tête, page `recherche.html`). Il lit les pages publiées du sitemap : cours et leurs parties, lexique, schémas, fiches, QCM, outils.
+
+À relancer après toute modification d'un cours, du lexique, d'une fiche, d'un QCM ou d'une page schéma. `python3 publication/recherche.py --verifier` dit si l'index est à jour, sans rien écrire.
+
+Les actualités ne sont pas dans l'index : le moteur les lit directement dans `data/actualites.json`. La tâche du lundi n'a donc pas à toucher à `data/recherche.json`.
