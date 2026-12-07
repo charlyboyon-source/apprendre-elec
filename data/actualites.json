@@ -3,6 +3,28 @@
   "actualites": [
     {
       "date": "2026-12-07",
+      "categorie": "Sécurité",
+      "titre": "Intérim : l'INRS rappelle que la sécurité se prépare avant le premier jour de mission",
+      "texte": "Dans une actualité du 1er décembre 2026, l'INRS rappelle que les salariés intérimaires changent souvent d'entreprise et de poste, parfois dans des secteurs où les accidents sont nombreux comme le BTP, ce qui les rend plus exposés aux accidents du travail. C'est l'entreprise utilisatrice, celle qui accueille l'intérimaire, qui doit évaluer les risques du poste et les inscrire dans son document unique d'évaluation des risques professionnels (DUERP). À l'arrivée, elle doit organiser un accueil adapté et une formation pratique à la sécurité ; pour les postes présentant des risques particuliers, une formation renforcée à la sécurité est obligatoire. L'intérimaire doit bénéficier du même niveau de protection qu'un salarié permanent.",
+      "a_retenir": "En mission d'intérim sur un chantier, ne commence pas sans accueil ni consignes : demande quels sont les risques du poste, les protections prévues et qui peut t'accompagner les premiers jours.",
+      "source": "INRS, actualité du 1er décembre 2026",
+      "url": "https://www.inrs.fr/actualites/travail-interimaire-prevention.html",
+      "image": "assets/photos/actu-norme.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-12-07",
+      "categorie": "Photovoltaïque",
+      "titre": "Batteries chez les particuliers : l'Ademe publie un état des lieux du marché",
+      "texte": "Le centre de ressources photovoltaique.info signale, le 4 décembre 2026, un rapport de l'Ademe sur les batteries résidentielles en France. Plus de 40 000 batteries sont aujourd'hui déclarées à Enedis, sans compter celles qui ne le sont pas. En septembre 2026, 18 % des nouvelles installations photovoltaïques déclarées comprenaient un système de stockage, contre 2 % en 2024. Le coût moyen constaté va de 500 à 700 € TTC par kWh installé. Le rapport liste aussi les enjeux du secteur, dont la déclaration des batteries au gestionnaire de réseau, l'évolution des normes d'installation, l'assurance et la cybersécurité.",
+      "a_retenir": "De plus en plus de clients demanderont une batterie avec leurs panneaux : garde en tête l'ordre de prix au kWh installé et pense à la déclaration de la batterie auprès du gestionnaire de réseau, un point que l'Ademe relève.",
+      "source": "photovoltaique.info, actualité du 4 décembre 2026",
+      "url": "https://www.photovoltaique.info/fr/actualites/detail/publication-rapport-de-lademe-concernant-le-secteur-des-batteries-residentielles/",
+      "image": "assets/photos/actu-onduleur.webp",
+      "image_generee": true
+    },
+    {
+      "date": "2026-12-07",
       "categorie": "Photovoltaïque",
       "titre": "Photovoltaïque jusqu'à 9 kWc : de nouveaux critères pour la TVA à taux réduit depuis le 1er décembre",
       "texte": "Depuis le 1er décembre 2026, les conditions pour appliquer le taux réduit de TVA à une installation photovoltaïque de 9 kWc ou moins posée dans un logement ont changé. Un arrêté du 10 novembre 2026, paru au Journal officiel du 25 novembre, remplace celui du 8 septembre 2025. Côté modules, il fixe des limites de bilan carbone, d'argent, de plomb et de cadmium, et demande une résistance aux grêlons de 5 cm. L'installateur doit avoir une qualification ou une certification professionnelle pour le photovoltaïque, adaptée au chantier. L'installation doit comporter un système de gestion d'énergie qui relève en temps réel la production et la consommation et pilote au moins un équipement électrique. Un devis accepté, avec acompte encaissé avant le 1er décembre, reste soumis à l'arrêté de 2025.",
