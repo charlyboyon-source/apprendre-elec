@@ -2,6 +2,17 @@
   "regles": "Une actualité n'est publiée que si elle est vérifiée sur une source officielle ou sur le site du fabricant, citée avec son lien. Texte écrit avec nos mots, jamais recopié. Les plus récentes en premier. Les images sont des photos générées par l'IA de Canva pour ce site (dossier assets/photos) : on ne reprend jamais les photos des fabricants ou d'autres sites.",
   "actualites": [
     {
+      "date": "2026-12-07",
+      "categorie": "Photovoltaïque",
+      "titre": "Photovoltaïque jusqu'à 9 kWc : de nouveaux critères pour la TVA à taux réduit depuis le 1er décembre",
+      "texte": "Depuis le 1er décembre 2026, les conditions pour appliquer le taux réduit de TVA à une installation photovoltaïque de 9 kWc ou moins posée dans un logement ont changé. Un arrêté du 10 novembre 2026, paru au Journal officiel du 25 novembre, remplace celui du 8 septembre 2025. Côté modules, il fixe des limites de bilan carbone, d'argent, de plomb et de cadmium, et demande une résistance aux grêlons de 5 cm. L'installateur doit avoir une qualification ou une certification professionnelle pour le photovoltaïque, adaptée au chantier. L'installation doit comporter un système de gestion d'énergie qui relève en temps réel la production et la consommation et pilote au moins un équipement électrique. Un devis accepté, avec acompte encaissé avant le 1er décembre, reste soumis à l'arrêté de 2025.",
+      "a_retenir": "Avant de chiffrer au taux réduit de TVA, demande au fournisseur l'attestation des modules en cours de validité et prévois le système de gestion d'énergie dans le devis.",
+      "source": "Journal officiel du 25 novembre 2026, texte n° 8 : arrêté du 10 novembre 2026 sur les critères du taux réduit de TVA pour le photovoltaïque jusqu'à 9 kWc dans les logements (fac-similé du Journal officiel mis en ligne par la FFIE)",
+      "url": "https://www.ffie.fr/fileadmin/user_upload/joe_20261125_0275_0008.pdf",
+      "image": "assets/photos/actu-onduleur.webp",
+      "image_generee": true
+    },
+    {
       "date": "2026-11-30",
       "categorie": "Sécurité",
       "titre": "Vibrations des machines tenues à la main : l'INRS rappelle les seuils et propose un outil d'évaluation",
